@@ -4,9 +4,9 @@
 
 3. ## Approach Description
 
-3.1 ### N^3
+    1. ### N^3
 
-3.2 ### N
+    2. ### N
 
 4. ## Evaluation
 
